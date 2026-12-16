@@ -1,0 +1,1 @@
+this is a voice to instrument music app that takes the melodies that are stuck in your head, and brings them to life without the years 0f experience required (yet)
